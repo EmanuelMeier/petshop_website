@@ -1,0 +1,14 @@
+:root {
+  --red: #c8102e;
+  --dark: #7d0a1d;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  color: var(--red);
+}
